@@ -1,0 +1,35 @@
+{
+	"blog_list":
+       	[
+		{
+			"created_date": "2026-08-26",
+			"modified_date": "2026-08-26",
+			"title": "moe is life (⌐■_■)",
+			"brief_text": "mewmowmoewmoewmoew",
+			"hyperlink": "./not_found.html",
+			"thumbnails": 
+			[
+
+			],
+			"tags": [
+				"test",
+				"cat"
+			]
+		},
+		{
+			"created_date": "2026-08-26",
+			"modified_date": "2026-08-26",
+			"title": "moe is 2222!!!! <><",
+			"brief_text": "bububububbububub",
+			"hyperlink": "./not_found.html",
+			"thumbnails": 
+			[
+
+			],
+			"tags": [
+				"test",
+				"fish"
+			]
+		}
+	]
+}
