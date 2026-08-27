@@ -50,6 +50,13 @@ header {
 	max-width: 900px;
 	margin: 0 auto;
 }
+.fish {
+	position: absolute;
+	max-width: 10%;
+	left: 100px;
+	top: 650px;
+	z-index: 1000;
+}
 #sidebar {
 	flex: 1;
 	max-width: 20%;
