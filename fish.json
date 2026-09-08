@@ -1,0 +1,15 @@
+{
+	"fishies":
+       	[
+		{
+			"species": "test_fish",
+			"drawn_by": "fish.wav",
+			"speed": 5,
+			"size": 7,
+			"hyperlink": "./fish/test_fish.png",
+			"water_type": "salt",
+			"spawn_rate": 0.5,
+			"depth": 700
+		}
+	]
+}
