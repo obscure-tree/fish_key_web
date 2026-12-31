@@ -26,17 +26,19 @@ async function fish_game(){
 	fish_update();
 }
 
+const MAX_FISH = 100;
+const FISH_SPAWN_RATE = 0.05;
 
 function fish_update(){
 		//random fish spawn chance
-		if(fish_list.length < 10){
-			if(Math.random() <= 0.1){
+		if(fish_list.length < MAX_FISH){
+			if(Math.random() <= FISH_SPAWN_RATE){
 				let rand_fish = fishdex[Math.floor(Math.random()*(fishdex.length - 1))];
 				if(Math.random() <= rand_fish.spawn_rate){
 					//TODO fix fish depth randomness to be determined by json file params
 					//TODO slightly randomize fish size based on actual fish
 					//TODO confine fish locations to on screen horizontally
-					fish_list.push(new Fish(rand_fish.species, rand_fish.hyperlink, rand_fish.speed, (Math.random()*0.4 + 0.8)*rand_fish.size, rand_fish.depth+(Math.floor(Math.random()*200) - 100), fish_list.length));
+					fish_list.push(new Fish(rand_fish.species, rand_fish.hyperlink, rand_fish.speed, (Math.random()*0.4 + 0.8)*rand_fish.size, rand_fish.depth+(Math.floor(Math.random()*400) - 200), fish_list.length));
 				}
 		}
 		}

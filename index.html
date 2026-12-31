@@ -11,8 +11,9 @@
     <link rel="shortcut icon"
  href="./favicon.ico">
     <script src="./fish.js"></script>
+    <script src="./lastfm.js"></script>
   </head>
-  <body onload="fish_game()">
+  <body onload="fish_game();getNowPlaying();">
 	  <div id="fish-overlay"></div>
 	  <header>
 		  <center>
@@ -24,7 +25,8 @@
 		  </center>
 	  </header>
 	  <main class="content">
-		  <section class="content-frame" id="sidebar">
+		  <section id="left-sidebar">
+			  <div class="content-frame" id="nav-panel">
 			  <img src="navigation.png" alt="Navigation">
 			  <ul>
 				  <li>
@@ -43,6 +45,19 @@
 					  things i like
 				  </li>
 			  </ul>
+			  </div>
+			  <div class="content-frame" id="now-playing">
+				  <a id="last-fm-url" href="https://www.last.fm/user/obscure_tree">
+					  <h3 id="now-playing-status"></h3>
+				  </a>
+				  <a id="song-url" href="">
+				  <img id="song-image" src="">
+				<p id="song-title">
+				</p>
+				  <p id="album-title"></p>
+				  <p id="song-artist"></p>
+				  </a>
+			  </div>
 		  </section>
 		  <section class="content-frame" id="main-content">
 			  <img src="./welcome.png" alt="Welcome!">
@@ -56,6 +71,13 @@
 
     <img src="./mogawa_under_construction.png" alt="Under Construction. Cool website coming soon! [mogawa from shimeji simulation digging a hole]">
 		  </section>
+		  <!--
+		  <section id="right-sidebar">
+			  <div class="content-frame">
+			  </div>
+
+		  </section>
+		  -->
 	  </main>
     <footer>
 	    <div id="footer-top">

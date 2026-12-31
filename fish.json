@@ -8,7 +8,7 @@
 			"size": 7,
 			"hyperlink": "./fish/test_fish.png",
 			"water_type": "salt",
-			"spawn_rate": 0.5,
+			"spawn_rate": 0.1,
 			"depth": 700
 		}
 	]

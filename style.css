@@ -57,22 +57,29 @@ header {
 	top: 650px;
 	z-index: 1000;
 }
-#sidebar {
+#left-sidebar {
 	flex: 1;
 	max-width: 20%;
 	position: sticky;
 	top: 10px;
 	align-self: flex-start;
+	margin: 20px auto;
+}
+#right-sidebar {
+	flex: 3;
+	max-width: 20%;
+	position: sticky;
+	top: 10px;
+	margin: 20px auto;
 }
 #main-content {
 	flex: 2;
+	margin: 20px auto;
 }
 .content-frame {
 	padding: 1rem;
-	width: 250px;
 	background-color: #52bfe0;
 	border: 3px solid #2596be;
-	margin: 20px auto;
 	border-radius: 10px;
 }
 footer {
@@ -103,4 +110,30 @@ footer {
 	font-size: 10px;
 	margin: 0;
 	padding: 0 0 10px 0;
+}
+#song-title {
+	font-size: 10px;
+	margin: 0;
+}
+#now-playing-status {
+	margin-bottom: 3px;
+	margin-top: 5px;
+	font-size: 15px;
+}
+#song-artist {
+	margin: 0;
+	font-size: 9px;
+}
+#album-title {
+	font-weight: bold;
+	margin: 0;
+	font-size: 10px;
+}
+#song-url {
+	color: inherit;
+	text-decoration: inherit;
+}
+#last-fm-url{
+	color: inherit;
+	text-decoration: inherit;
 }

@@ -2,6 +2,20 @@
 	"blog_list":
        	[
 		{
+			"created_date": "2026-12-30",
+			"modified_date": "2026-12-30",
+			"title": "2026 Top 5 Favorite Albums",
+			"brief_text": "My favorite albums/EPs from 2026",
+			"hyperlink": "./2026_albums/2026_albums.html",
+			"thumbnails": 
+			[
+
+			],
+			"tags": [
+				"music"
+			]
+
+		{
 			"created_date": "2026-08-26",
 			"modified_date": "2026-08-26",
 			"title": "moe is life (⌐■_■)",
